@@ -8,13 +8,18 @@
 [arduino stackexchange](https://arduino.stackexchange.com/questions/34244/storing-data-on-at24c02-eeprom-chips-with-arduino)
 
 # Arduino AD keyboard
+
+
 [[https://i.ibb.co/9Ts5Mb0/p.jpg]]
 [arduino forum](https://forum.arduino.cc/index.php?topic=436540.0)
 
 # HC-05 Bluetooth module
 
 [[https://i.ibb.co/9yT680Q/s-l1600.jpg]]
+
 [[https://i.ibb.co/74qpCJR/Bluetooth-HC-05-with-Arduino-bb.png]]
+
+[[https://i.ibb.co/V3w7N9P/1258-20-1-300x300.jpg]]
 
 Enter command mode: high on KEY pinout. Very important to set communication speed to 38400bps because command mode talk in this speed. Arduino and serial monitor still on 9600bps
 
