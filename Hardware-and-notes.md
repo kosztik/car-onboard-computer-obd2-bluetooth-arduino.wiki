@@ -2,17 +2,21 @@
 
 # AT24C02 Data Storage Module EEPROM Memory Module 2.7-5.5V I2C IIC Interface
 [[https://i.ibb.co/f1jsPtN/s-l500.jpg]]
-[Desc1](https://stackoverflow.com/questions/47823243/can-read-write-eeprom-address-however-can-only-read-write-first-memory-page/47829869#47829869)
-[https://arduino.stackexchange.com/questions/34244/storing-data-on-at24c02-eeprom-chips-with-arduino]
+
+
+[Stackoverflow](https://stackoverflow.com/questions/47823243/can-read-write-eeprom-address-however-can-only-read-write-first-memory-page/47829869#47829869)
+[arduino stackexchange](https://arduino.stackexchange.com/questions/34244/storing-data-on-at24c02-eeprom-chips-with-arduino)
 
 # Arduino AD keyboard
 [[https://i.ibb.co/9Ts5Mb0/p.jpg]]
-[https://forum.arduino.cc/index.php?topic=436540.0]
+[arduino forum](https://forum.arduino.cc/index.php?topic=436540.0)
 
-HC-05 Bluetooth module
+# HC-05 Bluetooth module
+
+[[https://i.ibb.co/9yT680Q/s-l1600.jpg]]
+[[https://i.ibb.co/74qpCJR/Bluetooth-HC-05-with-Arduino-bb.png]]
 
 Enter command mode: high on KEY pinout. Very important to set communication speed to 38400bps because command mode talk in this speed. Arduino and serial monitor still on 9600bps
-
 
 https://www.instructables.com/id/Setting-Up-Bluetooth-HC-05-With-Arduino/
 
