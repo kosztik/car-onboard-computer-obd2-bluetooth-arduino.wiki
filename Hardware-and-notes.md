@@ -14,16 +14,16 @@
 [arduino forum](https://forum.arduino.cc/index.php?topic=436540.0)
 
 # HC-05 Bluetooth module
-
+# module A
 [[https://i.ibb.co/9yT680Q/s-l1600.jpg]]
-
+# module B
 [[https://i.ibb.co/V3w7N9P/1258-20-1-300x300.jpg]]
 
 Enter command mode: high on KEY pinout. Very important to set communication speed to 38400bps because command mode talks in this speed. Arduino and serial monitor still on 9600bps
 
 [set up based on this article](https://www.instructables.com/id/Setting-Up-Bluetooth-HC-05-With-Arduino/)
 
-For some reason, this Bluetooth module can't be worked well for me. The pair was a success, but the link always failed. So I switched this version of Bluetooth HC-05 module:
+For some reason, this Bluetooth module (A) can't be worked well for me. The pair was a success, but the link always failed. So I switched this version of Bluetooth (B) HC-05 module:
 
 It has a small button to enter AT mode. In AT mode it needs just a next few commands:
 AT+PSWD=1234 # set up the right password
