@@ -27,12 +27,12 @@ For some reason, this Bluetooth module (A) can't be worked well for me. The pair
 
 So I switched this version of Bluetooth (B) HC-05 module:
 
-It has a small button to enter AT mode. In AT mode it needs just a next few commands:
-AT+PSWD=1234 # set up the right password
-AT+INIT
-AT+PAIR=12,34,56789c72,20 (,20 means 20 second timeout)
-AT+BIND=12,34,56789c72
-AT+LINK=12,34,56789c72
+It has a small button to enter AT mode. In AT mode it needs just a next few commands:<br />
+AT+PSWD=1234 # set up the right password<br />
+AT+INIT<br />
+AT+PAIR=12,34,56789c72,20 (,20 means 20 second timeout)<br />
+AT+BIND=12,34,56789c72<br />
+AT+LINK=12,34,56789c72<br />
 note: capital letters must be used!!!
 After switched back from AT mode, and typed ATI command, the ELM was answered to me, so the first trial was successful!
 
