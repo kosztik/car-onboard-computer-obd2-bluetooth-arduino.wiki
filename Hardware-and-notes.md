@@ -19,11 +19,13 @@
 # module B
 [[https://i.ibb.co/V3w7N9P/1258-20-1-300x300.jpg]]
 
-Enter command mode: high on KEY pinout. Very important to set communication speed to 38400bps because command mode talks in this speed. Arduino and serial monitor still on 9600bps
+Enter command mode: high on KEY pinout. Very important to set communication speed to 38400bps because command mode talks in this speed, BUT Arduino to the serial monitor MUST still on 9600bps
 
 [set up based on this article](https://www.instructables.com/id/Setting-Up-Bluetooth-HC-05-With-Arduino/)
 
-For some reason, this Bluetooth module (A) can't be worked well for me. The pair was a success, but the link always failed. So I switched this version of Bluetooth (B) HC-05 module:
+For some reason, this Bluetooth module (A) can't be worked well for me. The pair was a success, but the link always failed. 
+
+So I switched this version of Bluetooth (B) HC-05 module:
 
 It has a small button to enter AT mode. In AT mode it needs just a next few commands:
 AT+PSWD=1234 # set up the right password
@@ -32,9 +34,9 @@ AT+PAIR=12,34,56789c72,20 (,20 means 20 second timeout)
 AT+BIND=12,34,56789c72
 AT+LINK=12,34,56789c72
 note: capital letters must be used!!!
-After switched back from AT mode, and typed ATI command, the ELM was answer me, so the first trial was successful!
+After switched back from AT mode, and typed ATI command, the ELM was answered to me, so the first trial was successful!
 
-
+I used this connection for both
 [[https://i.ibb.co/74qpCJR/Bluetooth-HC-05-with-Arduino-bb.png]]
 
 
