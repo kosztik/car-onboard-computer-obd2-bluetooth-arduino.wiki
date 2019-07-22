@@ -1,5 +1,37 @@
 # Car onboard computer with arduino
 
+[[https://i.ibb.co/f1jsPtN/s-l500.jpg]]
+AT24C02 Data Storage Module EEPROM Memory Module 2.7-5.5V I2C IIC Interface
+https://stackoverflow.com/questions/47823243/can-read-write-eeprom-address-however-can-only-read-write-first-memory-page/47829869#47829869
+
+https://arduino.stackexchange.com/questions/34244/storing-data-on-at24c02-eeprom-chips-with-arduino
+
+Arduino AD keyboard
+https://forum.arduino.cc/index.php?topic=436540.0
+
+HC-05 Bluetooth module
+
+Enter command mode: high on KEY pinout. Very important to set communication speed to 38400bps because command mode talk in this speed. Arduino and serial monitor still on 9600bps
+
+
+https://www.instructables.com/id/Setting-Up-Bluetooth-HC-05-With-Arduino/
+
+For some reason this bluetooth module can't worked well for me. The pair was success, but the link always failed. So I switched this version of bluetooth HC-05 module:
+
+It has a small button to enter AT mode. In AT mode it needs just a next few command:
+AT+PSWD=1234 # set up the right password
+AT+INIT
+AT+PAIR=12,34,56789c72,20 (,20 means 20 second timeout)
+AT+BIND=12,34,56789c72
+AT+LINK=12,34,56789c72
+note: capital letters must be use!!!
+After switched back from AT mode, and typed ATI command, the ELM was answer me, so first trial was successful!
+
+I2C serial interface 1602 16x2 Character LCD
+
+Address: 0x27
+
+used library: LiquidCrystal I2C by Frank de Brabander version 1.1.2
 
 
 <p>
