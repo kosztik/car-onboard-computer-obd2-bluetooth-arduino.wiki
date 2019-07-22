@@ -1,13 +1,13 @@
 # Car onboard computer with arduino
 
-[[https://i.ibb.co/f1jsPtN/s-l500.jpg|width="150"]]
-AT24C02 Data Storage Module EEPROM Memory Module 2.7-5.5V I2C IIC Interface
-https://stackoverflow.com/questions/47823243/can-read-write-eeprom-address-however-can-only-read-write-first-memory-page/47829869#47829869
+#AT24C02 Data Storage Module EEPROM Memory Module 2.7-5.5V I2C IIC Interface
+[[https://i.ibb.co/f1jsPtN/s-l500.jpg]]
+[https://stackoverflow.com/questions/47823243/can-read-write-eeprom-address-however-can-only-read-write-first-memory-page/47829869#47829869]
+[https://arduino.stackexchange.com/questions/34244/storing-data-on-at24c02-eeprom-chips-with-arduino]
 
-https://arduino.stackexchange.com/questions/34244/storing-data-on-at24c02-eeprom-chips-with-arduino
-
-Arduino AD keyboard
-https://forum.arduino.cc/index.php?topic=436540.0
+#Arduino AD keyboard
+[[https://i.ibb.co/9Ts5Mb0/p.jpg]]
+[https://forum.arduino.cc/index.php?topic=436540.0]
 
 HC-05 Bluetooth module
 
