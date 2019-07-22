@@ -1,6 +1,6 @@
 # Car onboard computer with arduino
 
-[[https://i.ibb.co/f1jsPtN/s-l500.jpg]]
+[[https://i.ibb.co/f1jsPtN/s-l500.jpg|width="150"]]
 AT24C02 Data Storage Module EEPROM Memory Module 2.7-5.5V I2C IIC Interface
 https://stackoverflow.com/questions/47823243/can-read-write-eeprom-address-however-can-only-read-write-first-memory-page/47829869#47829869
 
